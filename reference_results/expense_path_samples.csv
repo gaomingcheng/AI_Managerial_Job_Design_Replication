@@ -1,0 +1,7 @@
+channel,management_scope,input_variable,conflicting_firm_years,complete,regression_n,mean,sd
+Coordination,Firm-wide management,coordination_expenses_threshold_70,80,5657,5615,3.1987519787628127,80.43219952304054
+Coordination,Unit management,coordination_expenses_threshold_70,80,12786,12768,5.1317822622122735,138.62988442426683
+Coordination,Operations management,coordination_expenses_threshold_70,80,52382,52380,7.370623392859482,250.8621290174777
+Education,Firm-wide management,education_to_payroll_measure,77,5343,5295,1.6807269885406668,1.146247856373238
+Education,Unit management,education_to_payroll_measure,77,11961,11943,1.6577660309262559,1.1539857949125587
+Education,Operations management,education_to_payroll_measure,77,49508,49505,1.7246541250850724,1.158073176017373

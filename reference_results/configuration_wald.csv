@@ -1,0 +1,10 @@
+model,management_scope,outcome,F,p,df_num,df_den
+roles,Firm-wide management,information_handling_score,3.222065281517144,0.02172307532486464,3,4330
+roles,Firm-wide management,decision_and_resolution_score,0.5935395311719983,0.6191966733144814,3,4330
+roles,Firm-wide management,liaison_and_coordination_score,1.0461465095718678,0.3708831038930983,3,4330
+roles,Unit management,information_handling_score,5.086627769451787,0.0016177060760863638,3,8088
+roles,Unit management,decision_and_resolution_score,7.08247300571614,9.4722044209287e-05,3,8088
+roles,Unit management,liaison_and_coordination_score,5.447686566056735,0.0009714297736535493,3,8088
+roles,Operations management,information_handling_score,24.7612087162743,5.424223164497633e-16,3,26827
+roles,Operations management,decision_and_resolution_score,21.643183185083384,5.3944959332132635e-14,3,26827
+roles,Operations management,liaison_and_coordination_score,17.76990691020585,1.6154012980934838e-11,3,26827
